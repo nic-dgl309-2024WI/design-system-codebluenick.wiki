@@ -30,7 +30,6 @@ Mike needs a platform that provides detailed information on rare and unique plan
   - Home
   - About Us
   - Products
-  - Gallery
   - Contact
 - Social Media Links
 2. Footer
@@ -39,11 +38,10 @@ Mike needs a platform that provides detailed information on rare and unique plan
   - Home
   - About Us
   - Products
-  - Gallery
   - Contact
   - FAQ
   - Resources
-  - Terms/Policies
+  - Terms and Conditions
   - Copyright Notice
 
 
