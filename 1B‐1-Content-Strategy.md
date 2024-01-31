@@ -66,39 +66,16 @@ Mike needs a platform that provides detailed information on rare and unique plan
       - Short Description
       - CTA Button
 
-4. Image Carousel
-
-5. Services Offered
+4. Services Offered
    - Service Icons
    - CTA Button
 
-6. Customer Stories
+5. Customer Stories
    - Testimonials Heading
    - Customer Experiences
       - Customer Name, Role
       - Photo
       - Testimonial
-
-2. About Section
-   1. About Header
-   2. About Description
-   3. CTA Button
-3. Product
-   1. Category Heading (Popular product)
-   2. Product Card
-      1. Product Name
-      2. Product Image
-      3. Product Description
-      4. Visit Detail
-4. Carousel
-5. Services
-   1. Services Icons
-6. Testimonials
-   1. Testimonials Heading
-   2. Testimonials sections
-      1. Name, Position
-      2. Image
-      3. Testimonials
 
 ### About Us Page
 1. Our Story Heading
@@ -122,10 +99,6 @@ Mike needs a platform that provides detailed information on rare and unique plan
 3. Detailed Description
 4. Related Products
 
-### Gallery Page
-1. Photo Gallery
-2. Navigation Buttons
-
 ### Contact Page
 1. Contact Information
 2. Get in Touch Form
@@ -138,8 +111,8 @@ Mike needs a platform that provides detailed information on rare and unique plan
 ### Resources
 1. Link to helpful resources
 2. Blogs
-3. Policies
 
 ### Terms and Conditions
 1. Headings
 2. Terms and Conditions
+3. Policies
