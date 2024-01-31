@@ -25,57 +25,57 @@ Mike needs a platform that provides detailed information on rare and unique plan
 ## Content outline
 ### Universal content
 1. Header
-- Logo
-- Navigation
-  - Home
-  - About Us
-  - Products
-  - Contact
-- Social Media Links
+* Logo
+* Navigation
+  * Home
+  * About Us
+  * Products
+  * Contact
+* Social Media Links
 2. Footer
-- Contact Info
-- Footer Navigation
-  - Home
-  - About Us
-  - Products
-  - Contact
-  - FAQ
-  - Resources
-  - Terms and Conditions
-  - Copyright Notice
+* Contact Info
+* Footer Navigation
+  * Home
+  * About Us
+  * Products
+  * Contact
+  * FAQ
+  * Resources
+  * Terms and Conditions
+  * Copyright Notice
 
 
 ### Home Page
 1. Welcome Section
-   - Banner Image
-   - Welcome Text
-   - CTA button
+   * Banner Image
+   * Welcome Text
+   * CTA button
 2. About Us Section
-   - About Header
-   - Brief Company Description
-   - CTA Button
+   * About Header
+   * Brief Company Description
+   * CTA Button
 3. Featured Products
-   - Hot Picks Heading
-   - Product Showcase
-      - Product Name
-      - Product Image
-      - Short Description
-      - CTA Button
+   * Hot Picks Heading
+   * Product Showcase
+      * Product Name
+      * Product Image
+      * Short Description
+      * CTA Button
 4. Services Offered
-   - Service Icons
-   - CTA Button
+   * Service Icons
+   * CTA Button
 5. Customer Stories
-   - Testimonials Heading
-   - Customer Experiences
-      - Customer Name, Role
-      - Photo
-      - Testimonial
+   * Testimonials Heading
+   * Customer Experiences
+      * Customer Name, Role
+      * Photo
+      * Testimonial
 
 ### About Us Page
 1. Our Story Heading
 2. Company Background
 3. Meet Our Team
-   - Team Members and Roles
+   * Team Members and Roles
 
 ### Product Page
 1. Top Categories
