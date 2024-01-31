@@ -47,78 +47,72 @@ Contact
 *Terms/Policies
 *Copyright Notice
 ### Page name
-# Home Page
-## Banner Section
-- Banner Image
-- Catchy Text
-- [Explore Now Button](#)
+### Home
+1. Home Banner Section
+   1. Banner Image
+   2. Banner Text
+   3. CTA Button
+2. About Section
+   1. About Header
+   2. About Description
+   3. Visit About Button
+3. Product
+   1. Category Heading (Popular product)
+   2. Product Card
+      1. Product Name
+      2. Product Image
+      3. Product Description
+      4. Visit Product Detail
+4. Carousel
+5. Services
+   1. Services Icons
+   2. Visit Services Button
+6. Testimonials
+   1. Testimonials Heading
+   2. Testimonials sections
+      1. Name, Position
+      2. Image
+      3. Testimonials
 
-## About Us Section
-- Introduction Header
-- Brief Description
-- [Learn More Button](#)
+### About Us Page
+1. About Heading
+2. About Us Description
+3. Meet Our Team
+   1. Experts and Availability
 
-## Featured Products
-- Popular Products Heading
-- Product Cards
-  - Product Name
-  - Product Image
-  - Short Description
-  - [Details Button](#)
+### Product List Page
+1. Category Heading (Popular product)
+2. Product Card
+   1. Product Name
+   2. Product Image
+   3. Product Description
+   4. Visit Product Detail
+3. Visit Category Product List Page
 
-## Image Carousel
+### Product Detail Page
+1. Product Heading
+2. Product Image
+3. Product Description
+4. Recommended Products
 
-## Our Services
-- Service Icons
-- [Discover More Button](#)
+### Gallery Page
+1. Images
+2. Pagination
 
-## Customer Testimonials
-- Testimonials Header
-- Individual Testimonials
-  - Name, Position
-  - Photo
-  - Testimonial Text
+### Contact Page
+1. Contact Address
+2. Contact Forms
+3. Contact Maps
 
-# About Us Page
-- About Us Header
-- Company Overview
-- Meet Our Team
-  - Team Members and Availability
+### FAQ
+1. FAQ questions
+2. FAQ answers
 
-# Product List Page
-- Popular Products Heading
-- Product Cards
-  - Product Name
-  - Product Image
-  - Brief Description
-  - [Details Button](#)
-- [Explore More Products Link](#)
+### Resources
+1. Resources List
+2. Visit Link
+3. Pagination
 
-# Product Detail Page
-- Product Details Header
-- Product Image
-- Detailed Description
-- Recommended Products Section
-
-# Gallery Page
-- Image Gallery
-- Pagination
-
-# Contact Page
-- Contact Details
-- Contact Forms
-- Location Map
-
-# FAQ Page
-- Frequently Asked Questions
-  - Questions
-  - Answers
-
-# Resources Page
-- Resource List
-- External Links
-- Pagination
-
-# Terms and Conditions Page
-- Legal Headings
-- Policy Lists
+### Terms and Conditions
+1. Headings
+2. Lists
