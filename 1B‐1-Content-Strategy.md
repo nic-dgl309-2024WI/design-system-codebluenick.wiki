@@ -12,11 +12,11 @@ A professional landscaper seeking bulk plant purchases for projects.
 ### Mike
 A botany enthusiast and researcher exploring rare and unique plant species.
 ## Needs statements
-Nick needs a way to quickly find and purchase specific plants so that he can efficiently tend to his plants despite having limited time for in-store visits.
+A home garderner needs a way to quickly find and purchase specific plants so that he can efficiently tend to his plants despite having limited time for in-store visits.
 
-Judy needs a streamlined process to order and track bulk plant shipments for her landscaping projects so that she can efficiently manage her projects.
+A professional landscaper Judy needs a streamlined process to order and track bulk plant shipments for her landscaping projects so that she can efficiently manage her projects.
 
-Mike needs a platform that provides detailed information on rare and unique plant species so that he can enhance his botanical research.
+A botany researcher needs a platform that provides detailed information on rare and unique plant species so that he can enhance his botanical research.
 ## Call to actions
 * Find the Right Plant for You: Plant Your Perfect Garden Today!
 * Learn the Art of Gardening: Cultivate Your Skills with Us!
