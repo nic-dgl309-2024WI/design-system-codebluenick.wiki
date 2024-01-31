@@ -52,12 +52,10 @@ Mike needs a platform that provides detailed information on rare and unique plan
    - Banner Image
    - Welcome Text
    - CTA button
-
 2. About Us Section
    - About Header
    - Brief Company Description
    - CTA Button
-
 3. Featured Products
    - Hot Picks Heading
    - Product Showcase
@@ -65,11 +63,9 @@ Mike needs a platform that provides detailed information on rare and unique plan
       - Product Image
       - Short Description
       - CTA Button
-
 4. Services Offered
    - Service Icons
    - CTA Button
-
 5. Customer Stories
    - Testimonials Heading
    - Customer Experiences
