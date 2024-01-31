@@ -25,7 +25,7 @@ A botany researcher needs a platform that provides detailed information on rare 
 ## Content outline
 ### Universal content
 1. Header
-* Logo
+* Logo. 
 * Navigation
   * Home
   * About Us
@@ -41,10 +41,7 @@ A botany researcher needs a platform that provides detailed information on rare 
   * Contact
   * FAQ
   * Resources
-  * Terms and Conditions
   * Copyright Notice
-
-
 ### Home Page
 1. Welcome Section
    * Banner Image
@@ -105,8 +102,4 @@ A botany researcher needs a platform that provides detailed information on rare 
 ### Resources
 1. Link to helpful resources
 2. Blogs
-
-### Terms and Conditions
-1. Headings
-2. Terms and Conditions
-3. Policies
+3. Terms & Conditions
