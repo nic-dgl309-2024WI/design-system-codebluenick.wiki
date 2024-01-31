@@ -25,48 +25,74 @@ Mike needs a platform that provides detailed information on rare and unique plan
 ## Content outline
 ### Universal content
 1. Header
-* Logo
-* Navigation
-Home
-About Us
-Products
-Gallery
-Contact
-* Social Media Links
+- Logo
+- Navigation
+  - Home
+  - About Us
+  - Products
+  - Gallery
+  - Contact
+- Social Media Links
 2. Footer
-* Contact Info
-* Footer Navigation
-* Home
-* About Us
-* Products
-* Gallery
-* Contact
-* FAQ
-* Resources
+- Contact Info
+- Footer Navigation
+  - Home
+  - About Us
+  - Products
+  - Gallery
+  - Contact
+  - FAQ
+  - Resources
+  - Terms/Policies
+  - Copyright Notice
 
-*Terms/Policies
-*Copyright Notice
-### Page name
-### Home
-1. Home Banner Section
-   1. Banner Image
-   2. Banner Text
-   3. CTA Button
+
+### Home Page
+1. Welcome Section
+   - Banner Image
+   - Welcome Text
+   - CTA button
+
+2. About Us Section
+   - About Header
+   - Brief Company Description
+   - CTA Button
+
+3. Featured Products
+   - Hot Picks Heading
+   - Product Showcase
+      - Product Name
+      - Product Image
+      - Short Description
+      - CTA Button
+
+4. Image Carousel
+
+5. Services Offered
+   - Service Icons
+   - CTA Button
+
+6. Customer Stories
+   - Testimonials Heading
+   - Customer Experiences
+      - Customer Name, Role
+      - Photo
+      - Testimonial
+
 2. About Section
    1. About Header
    2. About Description
-   3. Visit About Button
+   3. CTA Button
 3. Product
    1. Category Heading (Popular product)
    2. Product Card
       1. Product Name
       2. Product Image
       3. Product Description
-      4. Visit Product Detail
+      4. Visit Detail
 4. Carousel
 5. Services
    1. Services Icons
-   2. Visit Services Button
 6. Testimonials
    1. Testimonials Heading
    2. Testimonials sections
@@ -75,44 +101,45 @@ Contact
       3. Testimonials
 
 ### About Us Page
-1. About Heading
-2. About Us Description
+1. Our Story Heading
+2. Company Background
 3. Meet Our Team
-   1. Experts and Availability
+   - Team Members and Roles
 
-### Product List Page
-1. Category Heading (Popular product)
-2. Product Card
+### Product Page
+1. Top Categories
+2. Featured Products
    1. Product Name
    2. Product Image
-   3. Product Description
+   3. Highlights
    4. Visit Product Detail
-3. Visit Category Product List Page
+3. Browse by Category Button
+4. Search
 
 ### Product Detail Page
-1. Product Heading
-2. Product Image
-3. Product Description
-4. Recommended Products
+1. Product Overview
+2. Product Image Gallery
+3. Detailed Description
+4. Related Products
 
 ### Gallery Page
-1. Images
-2. Pagination
+1. Photo Gallery
+2. Navigation Buttons
 
 ### Contact Page
-1. Contact Address
-2. Contact Forms
-3. Contact Maps
+1. Contact Information
+2. Get in Touch Form
+3. Location Map
 
 ### FAQ
-1. FAQ questions
-2. FAQ answers
+1. Frequently Asked Questions
+2. Clear Answers
 
 ### Resources
-1. Resources List
-2. Visit Link
-3. Pagination
+1. Link to helpful resources
+2. Blogs
+3. Policies
 
 ### Terms and Conditions
 1. Headings
-2. Lists
+2. Terms and Conditions
