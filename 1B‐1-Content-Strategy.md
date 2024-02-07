@@ -60,7 +60,6 @@ A botany researcher needs a platform that provides detailed information on rare 
       * CTA Button
 4. Services Offered
    * Service Icons
-   * CTA Button
 5. Customer Stories
    * Testimonials Heading
    * Customer Experiences
