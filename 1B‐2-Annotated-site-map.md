@@ -1,1 +1,1 @@
-![Sitemap](https://github.com/nic-dgl309-2024WI/design-system-codebluenick/assets/62945525/acc6e24d-5fdb-4b15-adeb-86dc5addcecc)
+![sitemap](https://github.com/nic-dgl309-2024WI/design-system-codebluenick/assets/62945525/535bdf6e-ebc3-4f3b-9d33-531dbc44f460)
