@@ -21,6 +21,12 @@
 ## Feedback
 There are a few changes that I have to make in the code for better readability. Three typefaces are not necessary, hence I should remove one. The fonts look very similar so I should consider changing one of the typefaces. I need to add the contrast ratio for the colors used for better detailing. 
 ## Revisions
-Added js code and CSS styles to show the active link and have a hover effect on the links. 
-Since I have not used a color which has been applied to the text and background color both, I have not added multiple class names for it. 
+* Added js code and CSS styles to show the active link and have a hover effect on the links. 
+* Since I have not used a color which has been applied to the text and background color both, I have not added multiple class names for it.
+* Added color contrast ratio for the swatches on the color page.
+* Added swatches to display the text colors on different backgrounds.
+* Removed the typeface 'DM Sans' as it did not portray much difference among the other typefaces.
+* Updated the Typography page accordingly.
+* Made changes to the code including more comments for better readability. Changed the class names so that it follows consistent use of BEM.
 ## Reflection
+Overall, the revisions made to the report and project have significantly improved readability, usability, and consistency. Moving forward, continued attention to detail to best practices would further enhance the project's effectiveness.
