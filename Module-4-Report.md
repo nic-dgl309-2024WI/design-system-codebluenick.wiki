@@ -36,3 +36,19 @@ As we have come to the end of this project, there is a lot that I look upon now 
 The feedback that was received during our presentations helped me improve a lot. It is difficult to get all the minor details correct, but all we can do is try our very best. With this notion, I carried on developing the design system as well as the demo site for Outback Nursery, side-by-side. 
 
 In the end, I am very happy (if not completely satisfied) with what we have worked for this course. I am sure that there's room for improvement, and I would seize every opportunity to work on it.   
+
+
+## Bonus Revisions
+To complete the things that were left out, and also to add a finishing touch to the site, here is a list of things that I worked upon:
+* Added all the pages to design system.
+* Fixed layout issues for all. (Design-System pages and Outback Nursery components)
+* Adjusted banner image for better responsiveness.
+* Better design for the card slider carousel.
+* Transition for the bg image on services section to make it look like it fits in.
+* Added icons to 'Plan your Visit' section.
+* Add links to every CTA and social media icons (or buttons).
+* Added additional colours to the swatch.
+* Increased font size on desktop for better readability.
+* Added links for email.
+* Ensured responsiveness to all elements.
+* Better styles and effects for carousels, cards, background, etc.
