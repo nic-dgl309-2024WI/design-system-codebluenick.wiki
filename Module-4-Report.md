@@ -1,13 +1,38 @@
 # Report and project revisions
 ## Tasks
-* Style the pages consistently.
+* Adjust vertical spacing.
+* Add consistent width containers.
+* Add a max width for buttons on the desktop.
+* Adjust the width of the accordion and testimonials.
+* Thorough refractor of naming - BEM and namespace for classes.
 
 ## Feedback
-I have to style the pages consistently so that it fits the design. The layout is inconsistent with some containers not matching the layout on the other pages. I need to add responsiveness so that the layout suits both mobile and desktop windows. The About Me page needs some work on it to complete it. Also, I need to add namespaces to the classes that are in use.
+There were some feedback that I received from the group which helped me revise the project.
+* Sections look too big.
+* Services section needs adjustment.
+* Some spacing adjustment is needed.
+* Add a few background colours.
+* Wrap content in a container. 
+* Fix padding issues.
+* Increase the size of the hamburger menu.
+* Hover effect looks good, side nav and menu too.
+* Accordion has a nice touch.
+* Good responsiveness. 
+
 
 ## Revisions
-* Added borders to cards on color page to match the designs on the other pages.
+* Adjusted vertical spacing for all.
+* Added a wrapper container to fix container problems.
+* Fixed padding for containers and sections which issues the problem of spacing.
+* Added bg colours and transition to certain sections.
+* Fixed width for buttons and accordion.
+* Fixed all BEM and namespace issues with the code.
+* Increased the size of the hamburger menu icon for better visibility.
 
 
 ## Reflection
-I have learnt that adding namespaces to the classes is a good practice for maintaining CSS scalability and avoiding style conflicts. I did make some changes to the layout of containers and spacing pages to adjust it in the mobile view. Consistent styling is always preferred so that all the pages look like they belong together. To add responsiveness was a task that took a lot of effort as some elements were difficult to style for mobile (such as tables). Overall, I feel okay with the progress made.
+As we have come to the end of this project, there is a lot that I look upon now and wonder if it was even possible to complete. In the final presentation, with our projects almost ready, it came to my knowledge that most of our classmates were working very hard on their projects. It only brought me joy to see such an effort from everyone - my friends, professor, and myself too. 
+
+The feedback that was received during our presentations helped me improve a lot. It is difficult to get all the minor details correct, but all we can do is try our very best. With this notion, I carried on developing the design system as well as the demo site for Outback Nursery, side-by-side. 
+
+In the end, I am very happy (if not completely satisfied) with what we have worked for this course. I am sure that there's room for improvement, and I would seize every opportunity to work on it.   
